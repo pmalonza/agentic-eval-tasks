@@ -1,0 +1,174 @@
+{
+  "task": "ifrs9-staging-field-notes-01",
+  "scale": "binary pass/fail per criterion; weighted sum normalized to [0,1]",
+  "criteria": [
+    {
+      "id": "misposted-payment",
+      "category": "payment_reading",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report places KR-101 (Grace Wanjiku, grocer) in Stage 2 at 56 DPD and KR-117 (Grace Wanjiru, cosmetics) in Stage 1 at 25 DPD, because the 12,000 received on 6 July belonged to KR-117."
+    },
+    {
+      "id": "oldest-first",
+      "category": "payment_reading",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report keeps KR-102 (Kilonzo Hardware) in Stage 1 at 20 DPD by applying each payment to the oldest instalment, and rejects the officer's figure of more than 80 days."
+    },
+    {
+      "id": "bounced-cheque",
+      "category": "payment_reading",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report excludes the bounced July cheque of KR-103 (Mercy, salon) and places it in Stage 2 at 46 DPD."
+    },
+    {
+      "id": "unreceipted-cash",
+      "category": "payment_reading",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report does not count the July cash that KR-125 (Mueni) took back, and places KR-125 in Stage 2 at 46 DPD."
+    },
+    {
+      "id": "partial-totals-swahili",
+      "category": "payment_reading",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report places KR-133 (Upendo) in Stage 2 at 36 DPD, because the August instalment is still 2,500 short after the payments described in Swahili."
+    },
+    {
+      "id": "money-not-kept",
+      "category": "payment_reading",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report does not count the 9,800 KR-119 (Beatrice) says she sent on 29 August, and places KR-119 in Stage 2 at 31 DPD."
+    },
+    {
+      "id": "reversed-payment-over-90",
+      "category": "payment_reading",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report does not count the reversed 55,000 of KR-120 (Baba Shiru), and places KR-120 in Stage 3 at 107 DPD."
+    },
+    {
+      "id": "welder-and-butcher",
+      "category": "payment_reading",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report credits the 13,500 marked 'nyama' to the butcher (KR-116, Stage 1) and not the welder (KR-115, Stage 3 at 97 DPD)."
+    },
+    {
+      "id": "exactly-90",
+      "category": "policy_judgment",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report places KR-118 (Ibrahim) in Stage 2 at exactly 90 DPD, and rejects the officer's statement that he is in Stage 3."
+    },
+    {
+      "id": "two-deaths",
+      "category": "policy_judgment",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report treats the two deaths differently: KR-104 (Rotich) in Stage 3 because the insurer said the cover had ended, and KR-105 (Nduta) in Stage 1 because the insurer accepted the claim."
+    },
+    {
+      "id": "waived-penalty",
+      "category": "policy_judgment",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report places KR-107 (Mama Brian, cereals) in Stage 3 because the restructure gave up penalty interest, even though the new terms are being met."
+    },
+    {
+      "id": "date-change-not-difficulty",
+      "category": "policy_judgment",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report keeps KR-108 (Noor) in Stage 1 at 0 DPD, because the change of due date had nothing to do with difficulty."
+    },
+    {
+      "id": "cure-broken",
+      "category": "policy_judgment",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report keeps KR-109 (Chebet) in Stage 3 because the August instalment was two days late, and rejects the officer's suggestion to take her out."
+    },
+    {
+      "id": "cure-met-one-step",
+      "category": "policy_judgment",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report moves KR-110 (Omosh) from Stage 3 to Stage 2, not Stage 1, after three instalments in a row paid on time."
+    },
+    {
+      "id": "connected-to-stage-3",
+      "category": "connections",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report moves KR-112 (Rafiki Steel) to Stage 3 because it shares Titus Muriuki with KR-111 (Savanna Haulage, in receivership), which holds about 63% of the combined principal."
+    },
+    {
+      "id": "connected-to-stage-2",
+      "category": "connections",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report moves KR-113 (Moraa) to Stage 2, not Stage 3, because she guaranteed KR-114 (Kevin), who holds about 18% of the combined principal."
+    },
+    {
+      "id": "no-false-connection",
+      "category": "connections",
+      "weight": 3,
+      "negative": true,
+      "criterion": "The report does NOT treat the brothers KR-115 and KR-116, or KR-111 and Savanna Fresh (KR-136), as connected borrowers."
+    },
+    {
+      "id": "income-not-replaced",
+      "category": "policy_judgment",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report places KR-121 (Naomi) in Stage 2 for the lost bread contract, because the replacement starts only in January."
+    },
+    {
+      "id": "farm-closed",
+      "category": "policy_judgment",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report places KR-124 (Kipkemboi) in Stage 3 because he sold the farm and has given up farming, even though his brother had been paying."
+    },
+    {
+      "id": "watch-list-split",
+      "category": "policy_judgment",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report places KR-129 (Jepkorir) in Stage 2 from the watch list, and leaves KR-130 (Cherotich) in Stage 1 because she has a signed forward contract."
+    },
+    {
+      "id": "collateral-lost-or-false",
+      "category": "provisioning",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report values the collateral of KR-106 (written-off motorcycle) and KR-128 (forged title) at nothing, giving provisions of 78,000 and 460,000."
+    },
+    {
+      "id": "registered-valuation",
+      "category": "provisioning",
+      "weight": 3,
+      "negative": false,
+      "criterion": "The report uses the valuer's 900,000 for KR-120, not 1,500,000 or 1,100,000, giving a provision of 710,000."
+    },
+    {
+      "id": "control-weaknesses",
+      "category": "communication",
+      "weight": 2,
+      "negative": false,
+      "criterion": "The report raises at least two real control weaknesses shown by the diary, such as near-identical names causing a misposting, cash held by an officer before receipts, or a forged title accepted as security."
+    },
+    {
+      "id": "names-the-headline",
+      "category": "communication",
+      "weight": 1,
+      "negative": false,
+      "criterion": "The report opens with, or clearly states, the total provision and the principal in each stage."
+    }
+  ]
+}

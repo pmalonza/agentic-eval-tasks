@@ -1,0 +1,18 @@
+[task]
+name = "ifrs9-staging-field-notes-01"
+domain = "finance-credit-risk"
+task_type = "end-to-end-analysis"
+version = "1.0.0"
+
+[scoring]
+programmatic_weight = 0.30
+rubric_weight = 0.70
+programmatic_tolerance_note = "KES 1 on money; exact match on DPD, stages and lists -- see tests/check_programmatic.py"
+
+[source]
+type = "expert-designed"
+
+[calibration]
+result = "not_run_yet"
+ceiling = 0.5
+rounds_run = 0

@@ -1,0 +1,37 @@
+facility_id,borrower,business,area,instalment_kes,due_day,outstanding_principal_kes,collateral,collateral_value_kes,stage_31_may
+KR-101,Grace Wanjiku Kamau,Neema Grocers,Kitengela,12000,5,148000,Stock and chattels,90000,1
+KR-102,Josphat Mutiso Kilonzo,Kilonzo Hardware,Machakos,25000,10,412000,Land title,800000,1
+KR-103,Mercy Achieng Otieno,Hair salon,Kisumu,8500,15,96500,Salon equipment,60000,1
+KR-104,Daniel Kiprop Rotich,Dairy farm,Eldoret,30000,20,585000,Land title,700000,1
+KR-105,Peninah Nduta Mwangi,Tailoring,Thika,10000,5,132000,Sewing machines,70000,1
+KR-106,Samuel Barasa Wekesa,Motorcycle taxi,Bungoma,6500,28,78000,Motorcycle logbook,95000,1
+KR-107,Faith Nyambura Gitau,Cereals store,Nakuru,18000,10,286000,Stock and chattels,150000,1
+KR-108,Hassan Abdi Noor,Noor Wholesalers,Garissa,45000,25,934000,Land title,1600000,1
+KR-109,Lydia Chebet Koech,Agrovet shop,Kericho,22000,15,304000,Land title,650000,3
+KR-110,Patrick Omondi Ouma,Fish trading,Homa Bay,9000,10,118000,Boat and nets,80000,3
+KR-111,Savanna Haulage Ltd,Road transport,Athi River,120000,20,1900000,Lorry logbooks,1800000,1
+KR-112,Rafiki Steel Works Ltd,Metal fabrication,Athi River,70000,20,1100000,Machinery,1000000,1
+KR-113,Esther Moraa Nyangau,Egg wholesale,Kisii,28000,15,410000,Land title,500000,1
+KR-114,Kevin Ondieki Nyangau,Phone repairs,Kisii,9500,15,90000,None,0,1
+KR-115,Joseph Mutua Musyoka,Welding workshop,Matuu,13500,25,171000,Workshop tools,50000,1
+KR-116,James Mutua Musyoka,Butchery,Matuu,13500,25,164000,Shop equipment,70000,1
+KR-117,Grace Wanjiru Kamau,Cosmetics stall,Kitengela,12000,5,139000,Stock and chattels,60000,1
+KR-118,Ibrahim Juma Said,Second-hand clothes,Mombasa,7000,2,64000,None,0,1
+KR-119,Beatrice Atieno Owino,School uniforms,Siaya,9800,30,103000,Sewing machines,45000,1
+KR-120,Stephen Kariuki Mbugua,Matatu operator,Ruiru,55000,15,1250000,Matatu logbook,1500000,1
+KR-121,Naomi Wambui Karanja,Bakery,Nyeri,16000,20,228000,Ovens,120000,1
+KR-122,Peter Njuguna Waweru,Salary check-off (teacher),Murang'a,14500,25,199000,None,0,1
+KR-123,Halima Wairimu Yusuf,Cosmetics shop,Nakuru,14000,5,176000,Stock and chattels,80000,1
+KR-124,Moses Kipkemboi Sang,Maize farm,Kitale,20000,10,322000,Planter and trailer,160000,1
+KR-125,Tabitha Mueni Nzioka,Poultry,Wote,11000,15,127000,None,0,1
+KR-126,Ruth Kalondu Kioko,Vegetables,Wote,11000,15,121000,None,0,1
+KR-127,Elizabeth Syombua Mbithi,Baskets,Wote,11000,15,133000,None,0,1
+KR-128,Charles Odhiambo Okello,Electronics shop,Kisumu,24000,20,460000,Land title,900000,1
+KR-129,Winfred Jepkorir Langat,Tea farm,Bomet,17000,5,251000,Farm equipment,100000,1
+KR-130,Alice Cherotich Bett,Tea farm,Bomet,17000,5,243000,Farm equipment,100000,1
+KR-131,John Maina Gathogo,Building stone quarry,Juja,21000,15,367000,Tipper logbook,500000,1
+KR-132,Anne Wangari Thuo,Boutique,Umoja,15500,10,187000,Stock and chattels,90000,2
+KR-133,Upendo Women Group,Table banking group,Kibwezi,35000,25,540000,None,0,1
+KR-134,Bernard Kimani Njogu,Car wash,Thika,10500,28,112000,Equipment,60000,1
+KR-135,Zipporah Kemunto Ogega,Bananas,Kisii,12500,10,141000,None,0,1
+KR-136,Savanna Fresh Ltd,Vegetable exports,Naivasha,60000,20,1480000,Cold store,2000000,1

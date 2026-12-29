@@ -118,7 +118,6 @@ Without a key the rubric part scores 0, so even a perfect submission gets 0.30.
 ## About
 
 By Peter Mutua Malonza, PhD in Financial Mathematics (University of Nairobi).
-Parts of this repo were written with AI assistance (Claude).
 
 Mathematics tasks graded by unit tests are in the companion repo,
 [`agentic-scicode-tasks`](https://github.com/pmalonza/agentic-scicode-tasks).

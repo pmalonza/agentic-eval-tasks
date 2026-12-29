@@ -1,0 +1,18 @@
+{
+  "task_context": "Credit risk task: stage 36 loans under a written policy and compute provisions, when the only record of repayments is a field diary in English and Swahili. The hard part is reading the diary correctly: who paid, what was later corrected or reversed, and which non-payment facts trigger a policy rule. Grade a criterion PASS only if the report reaches the stated stage or figure and gives the stated reason. A figure may appear in a table and its reason elsewhere in the report.",
+  "rubric_path": "tests/rubric.json",
+  "golden_report_path": "solution/report.md",
+  "golden_answer_path": "solution/answer.json",
+  "agent_deliverables": {
+    "report": "report.md",
+    "answer": "answer.json"
+  },
+  "source_files_for_grounding": [
+    "environment/data/loan_book.csv",
+    "environment/data/field_notes.txt",
+    "environment/data/credit_policy.md"
+  ],
+  "trajectory_path": "trajectory.jsonl",
+  "judge_model_env_var": "JUDGE_MODEL",
+  "judge_model_default": "claude-sonnet-5"
+}

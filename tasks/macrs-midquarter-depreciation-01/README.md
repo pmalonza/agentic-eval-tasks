@@ -186,8 +186,8 @@ all three land at a perfect score.
 
 ## Calibration verdict
 
-**FAIL (too easy) — and the most decisive fail of any task in this
-repo.** All three tiers scored a perfect 1.0, with no differentiation at
+**Solved by all three models; difficulty target not met, by the widest
+margin of any task in this repo.** All three tiers scored a perfect 1.0, with no differentiation at
 all. The pre-registered concern in this README's "Calibration status"
 section (before the run) was that the MACRS mid-quarter convention is
 commonly-taught, heavily documented material, and that frontier models

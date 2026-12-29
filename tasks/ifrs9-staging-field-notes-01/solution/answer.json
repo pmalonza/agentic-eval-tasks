@@ -1,0 +1,199 @@
+{
+  "facilities": {
+    "KR-101": {
+      "dpd": 56,
+      "stage": 2,
+      "provision_kes": 14800.0
+    },
+    "KR-102": {
+      "dpd": 20,
+      "stage": 1,
+      "provision_kes": 4120.0
+    },
+    "KR-103": {
+      "dpd": 46,
+      "stage": 2,
+      "provision_kes": 9650.0
+    },
+    "KR-104": {
+      "dpd": 0,
+      "stage": 3,
+      "provision_kes": 165000.0
+    },
+    "KR-105": {
+      "dpd": 25,
+      "stage": 1,
+      "provision_kes": 1320.0
+    },
+    "KR-106": {
+      "dpd": 94,
+      "stage": 3,
+      "provision_kes": 78000.0
+    },
+    "KR-107": {
+      "dpd": 0,
+      "stage": 3,
+      "provision_kes": 196000.0
+    },
+    "KR-108": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 9340.0
+    },
+    "KR-109": {
+      "dpd": 0,
+      "stage": 3,
+      "provision_kes": 60800.0
+    },
+    "KR-110": {
+      "dpd": 0,
+      "stage": 2,
+      "provision_kes": 11800.0
+    },
+    "KR-111": {
+      "dpd": 10,
+      "stage": 3,
+      "provision_kes": 820000.0
+    },
+    "KR-112": {
+      "dpd": 0,
+      "stage": 3,
+      "provision_kes": 500000.0
+    },
+    "KR-113": {
+      "dpd": 0,
+      "stage": 2,
+      "provision_kes": 41000.0
+    },
+    "KR-114": {
+      "dpd": 107,
+      "stage": 3,
+      "provision_kes": 90000.0
+    },
+    "KR-115": {
+      "dpd": 97,
+      "stage": 3,
+      "provision_kes": 141000.0
+    },
+    "KR-116": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 1640.0
+    },
+    "KR-117": {
+      "dpd": 25,
+      "stage": 1,
+      "provision_kes": 1390.0
+    },
+    "KR-118": {
+      "dpd": 90,
+      "stage": 2,
+      "provision_kes": 6400.0
+    },
+    "KR-119": {
+      "dpd": 31,
+      "stage": 2,
+      "provision_kes": 10300.0
+    },
+    "KR-120": {
+      "dpd": 107,
+      "stage": 3,
+      "provision_kes": 710000.0
+    },
+    "KR-121": {
+      "dpd": 0,
+      "stage": 2,
+      "provision_kes": 22800.0
+    },
+    "KR-122": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 1990.0
+    },
+    "KR-123": {
+      "dpd": 25,
+      "stage": 1,
+      "provision_kes": 1760.0
+    },
+    "KR-124": {
+      "dpd": 20,
+      "stage": 3,
+      "provision_kes": 226000.0
+    },
+    "KR-125": {
+      "dpd": 46,
+      "stage": 2,
+      "provision_kes": 12700.0
+    },
+    "KR-126": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 1210.0
+    },
+    "KR-127": {
+      "dpd": 46,
+      "stage": 2,
+      "provision_kes": 13300.0
+    },
+    "KR-128": {
+      "dpd": 0,
+      "stage": 3,
+      "provision_kes": 460000.0
+    },
+    "KR-129": {
+      "dpd": 0,
+      "stage": 2,
+      "provision_kes": 25100.0
+    },
+    "KR-130": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 2430.0
+    },
+    "KR-131": {
+      "dpd": 0,
+      "stage": 2,
+      "provision_kes": 36700.0
+    },
+    "KR-132": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 1870.0
+    },
+    "KR-133": {
+      "dpd": 36,
+      "stage": 2,
+      "provision_kes": 54000.0
+    },
+    "KR-134": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 1120.0
+    },
+    "KR-135": {
+      "dpd": 20,
+      "stage": 1,
+      "provision_kes": 1410.0
+    },
+    "KR-136": {
+      "dpd": 0,
+      "stage": 1,
+      "provision_kes": 14800.0
+    }
+  },
+  "stage_1_principal_kes": 4440000,
+  "stage_2_principal_kes": 2585500,
+  "stage_3_principal_kes": 6546000,
+  "total_provision_kes": 3749750.0,
+  "stage_3_provision_kes": 3446800.0,
+  "over_90_dpd": [
+    "KR-106",
+    "KR-114",
+    "KR-115",
+    "KR-120"
+  ],
+  "moved_by_connection": [
+    "KR-112",
+    "KR-113"
+  ]
+}

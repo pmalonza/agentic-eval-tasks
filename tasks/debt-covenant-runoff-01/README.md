@@ -181,7 +181,7 @@ ties to the cent) and lost no points.
 
 ## Calibration verdict
 
-**FAIL (too easy).** No model scored at or below the 0.5 ceiling — the
+**Solved by all three models; difficulty target not met.** No model scored at or below the 0.5 ceiling — the
 lowest of three tiers, Haiku, still scored 0.955. Unlike
 `fpa-variance-analysis-01`, this is a **single-round** result (the
 mechanism wasn't iterated on after this first real test), but the

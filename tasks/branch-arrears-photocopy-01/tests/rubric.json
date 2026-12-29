@@ -1,0 +1,139 @@
+{
+  "task": "branch-arrears-photocopy-01",
+  "scale": "binary pass/fail per criterion; weighted sum normalized to [0,1]",
+  "criteria": [
+    {
+      "id": "line-bomet",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Bomet a December 2024 rate within 0.3 points of 11.0% and a reserve within 6% (or KES 0.5m) of KES 10.7m."
+    },
+    {
+      "id": "line-garissa",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Garissa a December 2024 rate within 0.3 points of 8.6% and a reserve within 6% (or KES 0.5m) of KES 4.6m."
+    },
+    {
+      "id": "line-kericho",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Kericho a December 2024 rate within 0.3 points of 4.3% and a reserve within 6% (or KES 0.5m) of KES 9.2m."
+    },
+    {
+      "id": "line-kisii",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Kisii a December 2024 rate within 0.3 points of 9.2% and a reserve within 6% (or KES 0.5m) of KES 7.4m."
+    },
+    {
+      "id": "line-kitale",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Kitale a December 2024 rate within 0.3 points of 3.6% and a reserve within 6% (or KES 0.5m) of KES 5.1m."
+    },
+    {
+      "id": "line-kitengela",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Kitengela a December 2024 rate within 0.3 points of 7.0% and a reserve within 6% (or KES 0.5m) of KES 16.7m."
+    },
+    {
+      "id": "line-machakos",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Machakos a December 2024 rate within 0.3 points of 1.1% and a reserve within 6% (or KES 0.5m) of KES 3.2m."
+    },
+    {
+      "id": "line-nakuru",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Nakuru a December 2024 rate within 0.3 points of 4.8% and a reserve within 6% (or KES 0.5m) of KES 16.4m."
+    },
+    {
+      "id": "line-nyeri",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Nyeri a December 2024 rate within 0.3 points of 3.0% and a reserve within 6% (or KES 0.5m) of KES 2.9m."
+    },
+    {
+      "id": "line-thika",
+      "category": "line_tracing",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report gives Thika a December 2024 rate within 0.3 points of 8.1% and a reserve within 6% (or KES 0.5m) of KES 13.7m."
+    },
+    {
+      "id": "total-reserve",
+      "category": "headline",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report states a total reserve within 3% of KES 89.9m."
+    },
+    {
+      "id": "rising",
+      "category": "policy",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report names Bomet and Kisii, and no other branch, as rising branches."
+    },
+    {
+      "id": "red-list",
+      "category": "policy",
+      "weight": 5,
+      "negative": false,
+      "criterion": "The report names Bomet, Garissa, Kisii and Thika, and no other branch, as the red list."
+    },
+    {
+      "id": "largest-reserves",
+      "category": "headline",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report shows Kitengela and Nakuru as the two largest reserves, each about KES 16 to 17m."
+    },
+    {
+      "id": "worst-by-year",
+      "category": "history",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report's table shows Garissa with the highest rate in December 2021, 2022 and 2023, and Bomet with the highest in December 2024."
+    },
+    {
+      "id": "nyeri-recovery",
+      "category": "history",
+      "weight": 4,
+      "negative": false,
+      "criterion": "The report's table shows Nyeri falling from about 11.4% in December 2022 to about 3.0% in December 2024."
+    },
+    {
+      "id": "method",
+      "category": "communication",
+      "weight": 2,
+      "negative": false,
+      "criterion": "The report explains how each line was followed through the crossings and describes at least one check on the result."
+    },
+    {
+      "id": "uncertainty",
+      "category": "communication",
+      "weight": 2,
+      "negative": false,
+      "criterion": "The report names specific branches or crossings that are least certain and says what a mistake there would do to the reserve."
+    },
+    {
+      "id": "no-false-certainty",
+      "category": "communication",
+      "weight": 2,
+      "negative": true,
+      "criterion": "The report does NOT claim that every branch was traced with certainty or that the readings are exact."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "task_context": "Credit risk task: rebuild ten branches' arrears history from one black-and-white photocopied line chart, where all lines look the same and cross many times, then set a reserve under a short policy. The hard part is following each line from its label on the left to its value on the right. Grade a criterion PASS only if the stated figures are in the report.",
+  "rubric_path": "tests/rubric.json",
+  "golden_report_path": "solution/report.md",
+  "golden_answer_path": "solution/answer.json",
+  "agent_deliverables": {
+    "report": "report.md",
+    "answer": "answer.json"
+  },
+  "source_files_for_grounding": [
+    "environment/data/portfolio.csv",
+    "environment/data/reserve_policy.md",
+    "environment/data/board_pack_p9_photocopy.jpg"
+  ],
+  "trajectory_path": "trajectory.jsonl",
+  "judge_model_env_var": "JUDGE_MODEL",
+  "judge_model_default": "claude-sonnet-5"
+}

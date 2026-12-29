@@ -17,7 +17,8 @@ programmatic_tolerance_note = "flat $10 absolute tolerance per dollar field; con
 type = "expert-designed"
 
 [calibration]
-verdict = "fail_too_easy"
+result = "solved_by_all_models"
+difficulty_target_met = false
 ceiling = 0.5
 lowest_reward_observed = 1.0
 rounds_run = 1

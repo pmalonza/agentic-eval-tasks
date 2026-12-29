@@ -13,6 +13,9 @@ programmatic_tolerance_note = "KES 1 on money; exact match on DPD, stages and li
 type = "expert-designed"
 
 [calibration]
-result = "not_run_yet"
+result = "solved_by_all_models"
+difficulty_target_met = false
 ceiling = 0.5
-rounds_run = 0
+lowest_reward_observed = 1.0
+rounds_run = 1
+last_run_date = "2026-12-29"

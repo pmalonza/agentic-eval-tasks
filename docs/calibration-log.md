@@ -4,8 +4,8 @@ The full record of how each task scored when three model tiers tried it,
 and what was learned. The short version is in the [README](../README.md#results).
 
 "The 0.5 ceiling" below is this repo's difficulty target: a task is hard
-enough when at least one model scores 0.5 or lower. None of the seven tasks
-has met it so far; every model solved every task.
+enough when at least one model scores 0.5 or lower. The first seven tasks
+did not meet it: every model solved every one. The ninth did.
 
 ## `fpa-variance-analysis-01` result: first mechanism
 
@@ -223,3 +223,24 @@ reading), or one where the hard part is extracting a fact from
 realistically messy source material rather than computing from a fact
 already cleanly given. See `kb-earned-contract-liability-01`'s
 recommendation section for the full reasoning.
+
+## `ifrs9-staging-field-notes-01` result: messy text is not enough
+
+This tested the first idea left open above: facts that have to be extracted from
+realistic, messy source material. Haiku, Sonnet and Opus all scored 1.000.
+Reading 138 informal notes in two languages, with later corrections and
+misleading opinions, caused no errors.
+
+## `branch-arrears-photocopy-01` result: target met
+
+This moved the facts out of text altogether. The numbers exist only as ten
+identical lines on a photocopied chart. Haiku scored 0.061, 0.038 and 0.038.
+Sonnet and Opus scored 1.000. Haiku measured heights well but could not keep
+track of which line belonged to which branch.
+
+An earlier draft of this task, with a different marker on each line, was dropped
+before any model was run because it was plainly too easy to read.
+
+**What changed the outcome** was not more rules or more data. It was a different
+skill: following something by eye. The full record is in
+[the task's README](../tasks/branch-arrears-photocopy-01/README.md#results).

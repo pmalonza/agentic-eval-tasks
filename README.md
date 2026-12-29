@@ -2,15 +2,18 @@
 
 [![Task checks](https://github.com/pmalonza/agentic-eval-tasks/actions/workflows/ci.yml/badge.svg)](https://github.com/pmalonza/agentic-eval-tasks/actions/workflows/ci.yml)
 
-Seven finance and actuarial tasks that test whether an AI agent can do
+Nine finance and actuarial tasks that test whether an AI agent can do
 professional work: read source documents, compute the right numbers, and
 explain them in a report. Each task has a reference solution, numeric
 checks and a weighted rubric.
 
-**Main finding:** three Claude model tiers solved all seven tasks, across seven
-different ways of making a task hard. If a method can be written down
-precisely, these models can carry it out, even when it is long, new to
-them, or hides a conflict between sources.
+**Main finding:** eight of the nine tasks were solved by every model tested
+(Claude Haiku, Sonnet and Opus). Long rules, hidden conflicts, a new method and
+messy notes in two languages did not stop them. The ninth did: when the numbers
+existed only as **lines on a photocopied chart**, Haiku failed all three runs,
+while Sonnet and Opus got every reading right.
+
+[![Ten identical black lines crossing on a photocopied chart](tasks/branch-arrears-photocopy-01/environment/data/board_pack_p9_photocopy.jpg)](tasks/branch-arrears-photocopy-01/)
 
 ## Results
 
@@ -19,6 +22,8 @@ model did better.
 
 | Task | What makes it tricky | Haiku | Sonnet | Opus | Outcome |
 |---|---|---:|---:|---:|---|
+| [`branch-arrears-photocopy-01`](tasks/branch-arrears-photocopy-01/) | Ten identical lines to follow across a photocopied chart | **0.061** | 1.000 | 1.000 | 🎯 Separates the models |
+| [`ifrs9-staging-field-notes-01`](tasks/ifrs9-staging-field-notes-01/) | 36 loans to stage from 138 field notes in English and Swahili | 1.000 | 1.000 | 1.000 | ✅ Solved by all three |
 | [`fpa-variance-analysis-01`](tasks/fpa-variance-analysis-01/) | A cost booked to the wrong product line, visible only by cross-checking two files | 1.00 | 0.98 | 1.00 | ✅ Solved by all three |
 | [`debt-covenant-runoff-01`](tasks/debt-covenant-runoff-01/) | Loan schedule where the order of rate step-up, interest and cash sweep matters | 0.955 | 0.977 | 1.000 | ✅ Solved by all three |
 | [`loan-daycount-accrual-01`](tasks/loan-daycount-accrual-01/) | Actual/360 interest over a leap year, with a tempting simpler convention | 0.831 | 0.944 | 1.000 | ✅ Solved by all three |
@@ -27,28 +32,32 @@ model did better.
 | [`rate-conflict-interest-analysis-01`](tasks/rate-conflict-interest-analysis-01/) | Two authoritative documents that disagree, with no hint | 1.000 | 1.000 | 1.000 | ✅ Solved by all three |
 | [`kb-earned-contract-liability-01`](tasks/kb-earned-contract-liability-01/) | An actuarial method first [published in February 2026](https://doi.org/10.3390/risks14030044) | 0.947 | 1.000 | 1.000 | ✅ Solved by all three |
 
-**Difficulty target: not met yet.** The aim was for at least one model to
-score 0.5 or lower on a task, so that it separates stronger models from
-weaker ones. The lowest score so far is 0.831. The tasks are sound, but too
-easy to rank these models.
+**Difficulty target: met by one task.** The aim is for at least one model to
+score 0.5 or lower, so that a task separates stronger models from weaker ones.
+`branch-arrears-photocopy-01` does that: Haiku scored 0.061, 0.038 and 0.038 in
+three runs (the table shows the first). The other eight are sound but too easy
+to rank these models.
 
 ### What this suggests
 
-- More rules, more entities or a newer method did not make a task hard.
-- The gaps between models were mostly in the written report, not the
-  numbers. In six of the seven tasks, every model's numeric answers passed
-  every check.
-- The next tasks should try something different: messy source documents, or
-  judgment calls with no single right answer.
+- If the facts can be read as text, these models find them and calculate
+  correctly, however scattered or complicated the facts are.
+- Following a line through crossings on an image is a separate skill, and there
+  the models differ sharply.
+- On the eight solved tasks, the gaps between models were mostly in the written
+  report, not the numbers.
 
 ### Limits
 
-- All three models are from one family (Claude), and their exact versions
-  were not recorded.
-- Six tasks were run once per model. `fpa-variance-analysis-01` was run
-  three times, and the table shows the last round.
-- Rubric scores for those six tasks were graded by hand against the rubric,
-  not by the automated judge in `tests/llm_judge.py`.
+- All three models are from one family (Claude). For the first seven tasks,
+  their exact versions were not recorded. The two newest were run on 29
+  December 2026.
+- Most tasks were run once per model. `fpa-variance-analysis-01` was run three
+  times (the table shows the last), and Haiku was run three times on
+  `branch-arrears-photocopy-01`.
+- The automated judge in `tests/llm_judge.py` was not used for eight of the nine
+  tasks. Six had their reports graded by hand against the rubric, and Claude
+  Opus graded the two newest.
 
 The [calibration log](docs/calibration-log.md) has the full analysis, and the
 [task authoring guide](docs/task-authoring-guide.md) has the standard each

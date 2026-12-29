@@ -13,6 +13,10 @@ programmatic_tolerance_note = "rates within 0.3 points, reserves within 6% or KE
 type = "expert-designed"
 
 [calibration]
-result = "not_run_yet"
+result = "separates_models"
+difficulty_target_met = true
 ceiling = 0.5
-rounds_run = 0
+lowest_reward_observed = 0.038
+rounds_run = 1
+runs_per_model = "haiku 3, sonnet 1, opus 1"
+last_run_date = "2026-12-29"

@@ -1,0 +1,18 @@
+[task]
+name = "branch-arrears-photocopy-01"
+domain = "finance-credit-risk"
+task_type = "end-to-end-analysis"
+version = "1.0.0"
+
+[scoring]
+programmatic_weight = 0.30
+rubric_weight = 0.70
+programmatic_tolerance_note = "rates within 0.3 points, reserves within 6% or KES 0.5m, total within 3% -- see tests/check_programmatic.py"
+
+[source]
+type = "expert-designed"
+
+[calibration]
+result = "not_run_yet"
+ceiling = 0.5
+rounds_run = 0

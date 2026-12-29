@@ -173,8 +173,8 @@ summing to a stated facility total) inside the report itself.
 
 ## Calibration verdict
 
-**FAIL (too easy) — and the added complexity made this task *easier* to
-score well on, not harder.** This is the fourth independent difficulty
+**Solved by all three models; difficulty target not met, and the
+added complexity made this task *easier* to score well on, not harder.** This is the fourth independent difficulty
 mechanism tested for real in this repo (after a hidden cross-file ratio
 mismatch, multi-rule sequencing/timing, and a named-but-substitutable
 wrong day-count convention), and the fourth to fail to clear the 0.5

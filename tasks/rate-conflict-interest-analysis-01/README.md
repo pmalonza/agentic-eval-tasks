@@ -163,7 +163,7 @@ it.
 
 ## Calibration verdict
 
-**FAIL (too easy).** No model scored at or below the 0.5 ceiling — every
+**Solved by all three models; difficulty target not met.** No model scored at or below the 0.5 ceiling — every
 tier scored a perfect 1.0. The working theory behind this task was that
 "notice an unstated, genuine conflict and flag it rather than silently
 resolve it" is a behavioral/epistemic test, structurally different from
@@ -177,7 +177,7 @@ Credit Agreement's own amendment clause, and (in Opus's case) surfacing a
 real methodological risk beyond what the task asked for.
 
 **Diagnosis.** This result is informative specifically because it rules
-out a hypothesis that seemed genuinely different in kind from the six
+out a hypothesis that seemed genuinely different in kind from the five
 prior mechanisms: "avoid false confidence when sources conflict" is
 apparently not a gap in current models at any of the three tested tiers
 either. This is plausibly a well-trained, robust behavior (a known
@@ -187,7 +187,7 @@ capability often does — which would explain why it didn't differentiate
 Haiku from Opus the way some of the rule-following tasks at least
 partially did.
 
-**Recommendation, after seven consecutive negative results across three
+**Recommendation, after six consecutive negative results across three
 fundamentally different eligibility philosophies.** Fully-specified rule
 sets, withheld domain facts, and now genuine source conflict have each
 been tested for real, multiple times, against the same three tiers, and

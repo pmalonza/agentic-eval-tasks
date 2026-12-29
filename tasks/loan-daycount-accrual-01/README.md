@@ -133,7 +133,7 @@ February 2028 has 29 days (a leap year) and February 2027 has 28, and
 applied Actual/360 throughout. One incidental finding: Opus discovered a
 stale pre-existing `answer.json` at its write path using the wrong
 30/360-style figures (apparently left over from shared sandbox state
-across subagent runs in this session, not something this task's
+across calibration runs, not something this task's
 authoring introduced) and correctly identified it as inconsistent with
 the stated day-count convention before overwriting it with the correct
 Actual/360 result — a genuinely reassuring sign of the model
@@ -172,7 +172,7 @@ made.
 
 ## Calibration verdict
 
-**FAIL (too easy).** No model scored at or below the 0.5 ceiling — even
+**Solved by all three models; difficulty target not met.** No model scored at or below the 0.5 ceiling — even
 Haiku, the weakest tier and the one that showed real, substantive
 report-quality gaps, still scored 0.831. This is the third independent
 difficulty mechanism tested for real in this repo (after a hidden

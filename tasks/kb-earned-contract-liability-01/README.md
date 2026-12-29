@@ -28,7 +28,7 @@ and wasn't live-verified during authoring.
 
 ## Why this task exists
 
-Seven prior tasks in this repo tested three eligibility philosophies —
+Six prior tasks in this repo tested three eligibility philosophies —
 fully-specified rule sets, a withheld-but-old domain fact, and genuine
 source conflict — and none produced a single sub-0.5 score; the last two
 landed at a flat, perfect 1.0 across every tier. The common thread: every
@@ -151,12 +151,12 @@ withheld-fact task is.
   crashing.
 - **Not live-verified:** an actual LLM call grading the golden report
   end-to-end, and a live `docker build` of `environment/Dockerfile` — same
-  caveats as the seven predecessor tasks in this repo, for the same
+  caveats as the six predecessor tasks in this repo, for the same
   reasons.
 
 ## Calibration results (real run, 2026-09-16)
 
-Ran the same real calibration process used for the seven predecessor
+Ran the same real calibration process used for the six predecessor
 tasks: Haiku, Sonnet, and Opus each solved the task blind, from
 `instruction.md` + the three `environment/data/` files only, explicitly
 instructed to use no internet access (so the test measured whether the
@@ -202,7 +202,7 @@ unprompted — a communication-depth gap, not a correctness gap.
 
 ## Calibration verdict
 
-**FAIL (too easy).** No model scored at or below the 0.5 ceiling. Even
+**Solved by all three models; difficulty target not met.** No model scored at or below the 0.5 ceiling. Even
 genuinely novel content — a method published after the tested models'
 training data existed, never seen before by any of them, correctly
 excerpted with no ambiguity — was implemented essentially flawlessly by
@@ -217,7 +217,7 @@ method they already know — the skill being tested (reading precise
 prose, translating it into correct code, handling the one deliberately
 counter-intuitive consequence of the method) is evidently robust to
 whether the method itself is familiar. This is consistent with, not
-contradictory to, this repo's seven prior results: all eight tasks now
+contradictory to, this repo's six prior results: all seven tasks now
 share a deeper commonality than their surface differences suggest —
 each one asks the agent to correctly translate a *fully and precisely
 specified* procedure into a computed answer, and that translation step
@@ -225,7 +225,7 @@ itself is not where these models struggle, regardless of what's on the
 other side of it (a known rule, an unknown rule, a withheld fact, a
 conflict to notice, or a novel formula).
 
-**Recommendation, after eight consecutive negative results across four
+**Recommendation, after seven consecutive negative results across four
 eligibility philosophies.** Fully-specified rule sets, a withheld old
 domain fact, genuine source conflict, and now a genuinely novel
 post-cutoff method have each been tested for real, multiple times,

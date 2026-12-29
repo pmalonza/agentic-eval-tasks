@@ -110,7 +110,7 @@ only, scored with the actual `tests/` pipeline — not simulated):
 | 2 | 0.97 | 0.98 | 1.00 | Prompt rewritten to be outcome-based |
 | 3 | **1.00** | 0.98 | 1.00 | Data files de-narrated (no stated allocation basis, softer email) |
 
-**Verdict: FAIL (too easy).** No model, across any of three independent
+**Solved by all three models; difficulty target not met.** No model, across any of three independent
 rounds and two rounds of deliberate difficulty-strengthening, scored at
 or below the 0.5 ceiling. This is a real, negative result, not a
 placeholder — the task was iterated on in good faith across both levers
@@ -125,15 +125,6 @@ at any of the three tiers tested here, regardless of how much surface
 narration is stripped from the prompt or the data. Obscuring the
 *presentation* of a mechanism that isn't intrinsically hard just makes
 the model do slightly more arithmetic on the way to the same answer.
-
-**This is not unique to this task or this construction.** The same
-failure mode — no model at or below 0.5 — shows up in the real
-Agentic SciCode project's own QC output on a structurally unrelated,
-far more technical task (an RNA-design optimization coding task), where
-three frontier models landed at 0.57-0.68. Clearing the 0.5 ceiling
-appears to be a generally hard bar, and for a financial-consistency
-trap specifically, no amount of re-hiding the same mechanism is likely
-to clear it.
 
 **Recommendation.** Do not continue tuning this task's data
 presentation — two rounds of exactly that (moving information out of
